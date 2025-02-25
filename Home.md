@@ -50,7 +50,7 @@ First, make sure to plug both the function generator and oscilloscope into the o
 ![IMG_1088](https://github.com/user-attachments/assets/f7d46a63-1dc5-41e2-a220-1d8cb14c62af)
 Figure 2: Voltage in and out from the Inverting op amp.
 
-2-3. After calculating the expected gain and comparing it with the measured (found from the ratio of resistance) we found that the moderate gain was on par with the expected value, however, when comparing our high gain voltages we found a huge difference in the expected and measured. there was almost a 10x difference which is most likely due to poor reading of the o-scope on our part. however, we still had a significant gain which is true for a high gain op amp
+2-3. After calculating the expected gain and comparing it with the measured (found from the ratio of resistance) we found that the moderate gain was on par with the expected values. However, when comparing our high gain voltages we found a huge difference in the expected and measured. There was almost a 10x difference which is most likely due to poor reading of the o-scope on our part, but could also be a result of "voltage saturation" occurring as we reach the higher limits of this component's abilities. However, we still had a significant gain which is true for a high gain op amp.
 
 ![IMG_1089](https://github.com/user-attachments/assets/cf25f99a-3485-40e5-b95c-27c005496b93)
 Figure 3: Expected gain vs Actual between the moderate and high gain op amps.
