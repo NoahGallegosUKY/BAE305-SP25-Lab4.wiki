@@ -12,7 +12,18 @@ Lab goal; T
 **Part 1 - Limits of Op Amps**
 1. The first step of this lab was to construct an inverting op amp circuit. the inverting operational amplifier is a configuration where the input signal is applied to the inverting (-) terminal through a resistor, whilst the non-inverting (+) terminal is grounded. the output is fed back to the inverting terminal through another resistor, setting the gain of the circuit.
 ![IMG_2265](https://github.com/user-attachments/assets/0c8c5985-ef0e-4fe4-988c-7fcbef0cf23d)
-Caption: Working Inverting op amp circuit with potentiometer as the 10 kΩ resistor
+Caption: Working Inverting op amp circuit with potentiometer as the 10 kΩ resistor.
+2. The next step was constructing a moderate gain op amp. this type of operational amplifier AMPLIFIES the input signal by a factor greater than 1 but not to an excessively high amount. It balances amplification and stability, ensuring that the circuit doesn't suffer from excessive distortion.
+![IMG_2266](https://github.com/user-attachments/assets/e03668f0-daf5-4d73-ac0f-8e3466d39dd3)
+Caption: Fully functioning moderate gain op amp built.
+![IMG_2267](https://github.com/user-attachments/assets/474d3a85-e569-4606-81bf-0eb12c7ce3e7)
+Caption: Moderate gain op amp connected to o-scope to measure the voltage gain.
+3. After building and measuring the voltage gain from the moderate operational amplifier, the next op amp was the high gain operational amplifier. the amplification that comes from the input signal should be much higher than 1 and exceeds a high amount.
+![IMG_1086](https://github.com/user-attachments/assets/18064c64-4ebb-40ab-ac87-ae65c2922f4f)
+Caption: Drawing of the oscilloscopes reading when measuring a high-gain operational op amp.
+
+**Part 2: Op Amps and Frequency Responses**
+1. In this section we constructed a voltage follower op amp
 
 # Test Equipment
 1. Fluke 87 V DMM
