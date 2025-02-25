@@ -6,10 +6,13 @@ Submitted: 2/24/2025
 # Summary
 In this lab, we explored the behavior of operational amplifier (op-amp) circuits, including inverting amplifiers, voltage followers, integrators, and differentiators. The main goal was to understand how these circuits work in practice and compare their performance to theoretical predictions. We focused on key characteristics like gain, frequency response, and the relationship of their input and output voltages. 
 To do this, we built and tested several circuits. For the inverting amplifiers, we measured input and output voltages across a range of values and compared it with our calculated gain to judge the performance of our circuits and op-amps. We built circuits to test for low gain, moderate gain and high gain to observe the performance of our LM741 Op-Amp and collected data on output voltage with our DMM to compare it with our calculated gain.  We also built a voltage follower to verify its behavior and raised the frequency on the function generator until it no longer matched input and output voltages  to test its frequency limits. For the integrator and differentiator, we tested how they processed different input waveforms from the function generator (sine, square, and triangle waves) and used our oscilloscope to observe how the expected mathematical operations were successfully performed. These tests gave us an overview of several of the ways Op-Amps function and we were able to observe a lot of their functions and some of the limits of their applicability in different scenarios, such as high frequency.
-# Materials
-
 
 # Assembly Procedures
+Before Building circuits we went ahead and measured all of the resistors and capacitors that were needed for this lab:
+
+![IMG_1090](https://github.com/user-attachments/assets/75f6a93e-7584-49c1-9f6a-7a40b1029b31)
+
+Figure 1: Expected vs actual resistance and capacitance values.
 **Part 1 - Limits of Op Amps**
 1. The first step of this lab was to construct an inverting op amp circuit. the inverting operational amplifier is a configuration where the input signal is applied to the inverting (-) terminal through a resistor, whilst the non-inverting (+) terminal is grounded. the output is fed back to the inverting terminal through another resistor, setting the gain of the circuit.
 ![IMG_2265](https://github.com/user-attachments/assets/0c8c5985-ef0e-4fe4-988c-7fcbef0cf23d)
