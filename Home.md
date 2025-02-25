@@ -70,6 +70,14 @@ Figure 7: Triangular wave vs its integration, sine wave
 
 6. Finally, the differentiating op-amp functions similarly to the integrating op-amp, but instead of computing the integral, it calculates the derivative of the input signal. We successfully observed this behavior on the O-scope.
 
+![image](https://github.com/user-attachments/assets/83fea2e8-e93f-4f92-af9f-c2e3bc630727)
+Figure 8: Sine wave vs its derivative, cosine wave
+
+![image](https://github.com/user-attachments/assets/483eab36-7019-4dc6-9a63-f5e97ee1a79b)
+Figure 9: Triangle wave vs its derivative, square wave
+
+Figure 10: Square wave vs its derivative (tangent)
+
 
 # Discussion
 **Q1:** The unity gain and moderate gain amplifiers worked well, with results very close to the theoretical values. However, the high-gain amplifier was way off, likely because the output hit the op-amp’s maximum voltage limit and couldn’t go higher. Within our margin of error, we would consoder the first two circuits successful, with the high-gain circuit there was an error in our measurement or we reached max capacity for our op-amp. 
