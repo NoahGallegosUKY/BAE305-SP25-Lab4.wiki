@@ -59,6 +59,14 @@ Figure 3: Expected gain vs Actual between the moderate and high gain op amps.
 Figure 4: Voltage in and out readings and the gain of the voltage follower circuit
 
 5. The next circuit was the integrating op-amp, designed to compute the integral of the input signal. We successfully demonstrated this, as the waveform observed matched the expected integral of the input signal
+![image](https://github.com/user-attachments/assets/29f37928-1a5d-4178-9a20-36d992d11da5)
+Figure 5: Sine wave vs its integration, the cosine wave
+
+![image](https://github.com/user-attachments/assets/e7587a48-4667-46ce-9614-f4be5b5995fb)
+Figure 6: Square wave vs its integration, triangular wave
+
+![image](https://github.com/user-attachments/assets/cd2d9bb1-af6c-4d80-813c-fd3f3254a4d3)
+Figure 7: Triangular wave vs its integration, sine wave
 
 6. Finally, the differentiating op-amp functions similarly to the integrating op-amp, but instead of computing the integral, it calculates the derivative of the input signal. We successfully observed this behavior on the O-scope.
 
