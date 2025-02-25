@@ -53,6 +53,9 @@ Figure 2: Voltage in and out from the Inverting op amp.
 
 ![IMG_1089](https://github.com/user-attachments/assets/cf25f99a-3485-40e5-b95c-27c005496b93)
 Figure 3: Expected gain vs Actual between the moderate and high gain op amps.
+4. After setting up the voltage follower operational amplifier, our goal was to achieve a neutral gain, meaning the output voltage should exactly match the input voltage. Our results confirmed this expectation-our measure output voltage was nearly identical to the input voltage!
+![IMG_1091](https://github.com/user-attachments/assets/86b71ca6-af1e-454e-89bb-801f02cdcda6)
+Figure 4: Voltage in and out readings and the gain of the voltage follower circuit
 
 
 # Discussion
