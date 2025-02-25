@@ -24,6 +24,9 @@ Caption: Drawing of the oscilloscopes reading when measuring a high-gain operati
 
 **Part 2: Op Amps and Frequency Responses**
 1. In this section we constructed a voltage follower op amp
+The setup consisted of a a single resistor with a value of 65kΩ connected with a function generator's voltage output and the op amp's non-inverting input with a single wire directly linking the inverting input to the output terminal. as instructed the function generator was set to 1 kHz and 2 volt sine waves. The o-scope was used to compare the input and outputs gain. we also changed the frequency to see if their was a limit on the 741 operational amplifier.
+2. The next operational amplifier was the Integrating amplifier. the setup for this was rather different from the voltage follower op amp where there's in addition of a 1 nano-Farad capacitor in which is in parallel with a resistor (220kΩ). The goal of the integration op amp circuit is to perform mathematical integration of the input signal and its output represents the accumulated sum of the input voltage over time. the frequency on the function generator as well as the voltage peak to peak was 4kHz, and 1V. We also switched between each shaped wave as instructed to
+3. The final op amp circuit was  the Differentiating op amp circuit. the change in circuit comes from replacing the resistor found between the input voltage and inverting input pin with a 100 nano-Farad capacitor and also, taking the capacitor that was in parallel out and replacing the resistor with something a tad smaller. using the function generator the frequency was set to 1 kHz and 2V and switched the waves through each shape.
 
 # Test Equipment
 1. Fluke 87 V DMM
