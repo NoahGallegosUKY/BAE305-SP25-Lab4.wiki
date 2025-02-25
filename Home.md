@@ -52,45 +52,47 @@ First, make sure to plug both the function generator and oscilloscope into the o
 1. For the Inverting operational amplifier we observed that the input voltage was very similar to the output voltage, but the signs were flipped. we also noticed that the input voltage was much closer to the power supplies voltage than the output voltage in which we believe its due to the resistance not being 1.
 ![IMG_1088](https://github.com/user-attachments/assets/f7d46a63-1dc5-41e2-a220-1d8cb14c62af)
 Figure 2: Voltage in and out from the Inverting op amp.
-
-2-3. After calculating the expected gain and comparing it with the measured (found from the ratio of resistance) we found that the moderate gain was on par with the expected values. However, when comparing our high gain voltages we found a huge difference in the expected and measured. There was almost a 10x difference which is most likely due to poor reading of the o-scope on our part, but could also be a result of "voltage saturation" occurring as we reach the higher limits of this component's abilities. However, we still had a significant gain which is true for a high gain op amp.
+![Picture1](https://github.com/user-attachments/assets/5aec9786-2f0e-4a54-9bf3-ae1028da9715)
+Figure 3:Graph showing our calculated V-out as orange line vs actual data as blue dots
+2-3. After calculating the expected gain and comparing it with the measured (found from the ratio of resistance) we found that the moderate gain was on 
+par with the expected values. However, when comparing our high gain voltages we found a huge difference in the expected and measured. There was almost a 10x difference which is most likely due to poor reading of the o-scope on our part, but could also be a result of "voltage saturation" occurring as we reach the higher limits of this component's abilities. However, we still had a significant gain which is true for a high gain op amp.
 
 ![IMG_1089](https://github.com/user-attachments/assets/cf25f99a-3485-40e5-b95c-27c005496b93)
-Figure 3: Expected gain vs Actual between the moderate and high gain op amps.
+Figure 4: Expected gain vs Actual between the moderate and high gain op amps.
 4. After setting up the voltage follower operational amplifier, our goal was to achieve a neutral gain, meaning the output voltage should exactly match the input voltage. Our results confirmed this expectation-our measure output voltage was nearly identical to the input voltage!
 ![IMG_1091](https://github.com/user-attachments/assets/86b71ca6-af1e-454e-89bb-801f02cdcda6)
-Figure 4: Voltage in and out readings and the gain of the voltage follower circuit
+Figure 5: Voltage in and out readings and the gain of the voltage follower circuit
 
 5. The next circuit was the integrating op-amp, designed to compute the integral of the input signal. We successfully demonstrated this, as the waveform observed matched the expected integral of the input signal
 ![image](https://github.com/user-attachments/assets/29f37928-1a5d-4178-9a20-36d992d11da5)
-Figure 5: Sine wave vs its integration, the cosine wave
+Figure 6: Sine wave vs its integration, the cosine wave
 
 ![image](https://github.com/user-attachments/assets/e7587a48-4667-46ce-9614-f4be5b5995fb)
-Figure 6: Square wave vs its integration, triangular wave
+Figure 7: Square wave vs its integration, triangular wave
 
 ![image](https://github.com/user-attachments/assets/cd2d9bb1-af6c-4d80-813c-fd3f3254a4d3)
-Figure 7: Triangular wave vs its integration, sine wave
+Figure 8: Triangular wave vs its integration, sine wave
 
 6. Finally, the differentiating op-amp functions similarly to the integrating op-amp, but instead of computing the integral, it calculates the derivative of the input signal. We successfully observed this behavior on the O-scope.
 
 ![image](https://github.com/user-attachments/assets/83fea2e8-e93f-4f92-af9f-c2e3bc630727)
-Figure 8: Sine wave vs its derivative, cosine wave
+Figure 9: Sine wave vs its derivative, cosine wave
 
 ![image](https://github.com/user-attachments/assets/483eab36-7019-4dc6-9a63-f5e97ee1a79b)
-Figure 9: Triangle wave vs its derivative, square wave
+Figure 10: Triangle wave vs its derivative, square wave
 
 ![image](https://github.com/user-attachments/assets/cf05739d-b6d4-431d-ba80-04b67f0e216a)
-Figure 10: Square wave vs its derivative (tangent) (sourced from the [internet](https://www.testandmeasurementtips.com/demonstration-integration-and-differentiation-circuits-faq/)
+Figure 11: Square wave vs its derivative (tangent) (sourced from the [internet](https://www.testandmeasurementtips.com/demonstration-integration-and-differentiation-circuits-faq/)
 
 
 # Discussion
-**Q1:** The unity gain and moderate gain amplifiers worked well, with results very close to the theoretical values. However, the high-gain amplifier was way off, likely because the output hit the op-amp’s maximum voltage limit and couldn’t go higher. Within our margin of error, we would consoder the first two circuits successful, with the high-gain circuit there was an error in our measurement or we reached max capacity for our op-amp. 
+**Q1:** The unity gain and moderate gain amplifiers worked well, with results very close to the theoretical values(fig.3). However, the high-gain amplifier was way off(fig.4), likely because the output hit the op-amp’s maximum voltage limit and couldn’t go higher. Within our margin of error, we would consoder the first two circuits successful, with the high-gain circuit there was an error in our measurement or we reached max capacity for our op-amp. 
 
 **Q2:** Op-amps like the LM741 can’t output voltages higher than their supply voltage. In our lab, this meant the output started to skew from expected values when it got too close to ±15V, especially in the high-gain circuit where we didn't reach nearly what we expected, while still achieving a higher gain than the other circuits. This limit and its results are important to keep in mind when designing circuits to avoid unexpected behavior. 
 
-**Q3:**The LM741 is mostly symmetric, meaning it works similarly for positive and negative voltages. In our tests, we didn’t notice any big differences between the two. However, at very high gains or near the voltage limits, small asymmetries might show up due to minor imperfections in the op-amp
+**Q3:** The LM741 is mostly symmetric, meaning it works similarly for positive and negative voltages. In our tests, we didn’t notice any big differences between the two. However, at very high gains or near the voltage limits, small asymmetries might show up due to minor imperfections in the op-amp
 
-**Q4**: Our differentiating and integrating op-amps were able to successfully complete the expected operations. Our differentiator circuit was able to successfully show us the derivative wave-forms of all three inputs. Our sin wave was transformed into an inverted cosine wave, our triangle wave was differentiated into a square wave, reflecting its mostly constant rate of change with jumps into positive or negative slope, and our square wave was differentiated into a line with large spikes and dips representing its abrupt changes in value. Our integrator circuit transformed our sin wave into a cosine wave, not inverted, our square wave was integrated into a triangle wave(the opposite of the differentiation above) and our triangle wave was integrated into a smooth parabolic wave, as expected.
+**Q4**: Our differentiating and integrating op-amps were able to successfully complete the expected operations. Our differentiator circuit was able to successfully show us the derivative wave-forms of all three inputs. Our sin wave was transformed into an inverted cosine wave(fig.9), our triangle wave was differentiated into a square wave(fig.10), reflecting its mostly constant rate of change with jumps into positive or negative slope, and our square wave was differentiated into a line with large spikes and dips representing its abrupt changes in value(fig.11). Our integrator circuit transformed our sin wave into a cosine wave(fig.6), not inverted this time, our square wave was integrated into a triangle wave, the opposite of the differentiation above,(fig.7) and our triangle wave was integrated into a smooth parabolic wave(fig. 8), as expected.
 
 # Conclusion
 This lab was a great opportunity to see op-amp circuits in action and understand their practical applications. One of the key takeaways was how closely the experimental results matched the theoretical predictions for gain in the inverting amplifiers. Another important lesson was how different circuits, like the integrator and differentiator, process signals in unique ways. We got to see several different functions of these circuits and visualize their resulting outputs with a number of different methods. Seeing the input and output waveforms for sine, square, and triangle waves helped us visualize the mathematical operations these circuits perform, and helped us directly see the mathematical operations being performed.  However, we also observed some limitations, like the 741 op-amp’s frequency constraints.  In that respect, the lab reinforced the importance of considering real-world factors like component tolerances and frequency limits when designing circuits. These insights are directly applicable to engineering tasks like signal processing, filtering, and amplification. Overall, it was fascinating to see how this one components can be utilized in a number of complex and highly practical ways, just by manipulating the circuit around it.
