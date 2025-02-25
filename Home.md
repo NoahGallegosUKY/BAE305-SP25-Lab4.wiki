@@ -10,7 +10,7 @@ To do this, we built and tested several circuits. For the inverting amplifiers, 
 # Assembly Procedures
 Before Building circuits we went ahead and measured all of the resistors and capacitors that were needed for this lab:
 
-![IMG_1090](https://github.com/user-attachments/assets/75f6a93e-7584-49c1-9f6a-7a40b1029b31)
+![IMG_1089](https://github.com/user-attachments/assets/79ef827b-6901-4e8d-801c-9cf59ac7d5eb)
 
 Figure 1: Expected vs actual resistance and capacitance values.
 **Part 1 - Limits of Op Amps**
@@ -79,7 +79,8 @@ Figure 8: Sine wave vs its derivative, cosine wave
 ![image](https://github.com/user-attachments/assets/483eab36-7019-4dc6-9a63-f5e97ee1a79b)
 Figure 9: Triangle wave vs its derivative, square wave
 
-Figure 10: Square wave vs its derivative (tangent)
+![image](https://github.com/user-attachments/assets/cf05739d-b6d4-431d-ba80-04b67f0e216a)
+Figure 10: Square wave vs its derivative (tangent) (sourced from the [internet](https://www.testandmeasurementtips.com/demonstration-integration-and-differentiation-circuits-faq/)
 
 
 # Discussion
