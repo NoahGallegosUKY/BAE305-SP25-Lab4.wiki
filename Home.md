@@ -45,26 +45,14 @@ Procedure Step 4:
 First, make sure to plug both the function generator and oscilloscope into the outlets and power them on with the switch. After this, using the breadboard and a 10k ohm resistor, connect the resistor to the output of the function generator and set the function generator to produce a 2kHz sine wave of maximum amplitude. Photos below show the overall connection and the function generator. Connect the D.C. Power Supply to the breadboard resistor too. Then, using the scrolls on the oscilloscope and buttons, you will be able to use the cursor to find the amplitude and frequency of the output. For the DMM reading, the DMM dial must be set to AC voltage, and the reading will display the voltage in an RMS value.   
    
 # Test Results
-The results obtained for step 1 and step 2 of this lab are in the photo of the table below: 
+1. For the Inverting operational amplifier we observed that the input voltage was very similar to the output voltage, but the signs were flipped. we also noticed that the input voltage was much closer to the power supplies voltage than the output voltage in which we believe its due to the resistance not being 1.
+![IMG_1088](https://github.com/user-attachments/assets/f7d46a63-1dc5-41e2-a220-1d8cb14c62af)
+Figure 2: Voltage in and out from the Inverting op amp.
 
-![image](https://github.com/user-attachments/assets/5da1d38e-8a84-4706-97b3-4ad9608ca4a7)
-Caption: Table that reads the color code of resistor, expected resistance, minimum and maximum values within tolerance, measured resistance, and if the resistor was within the range or not. The resistance of the cables was found to be 0.03 Ohms. 
+2-3. After calculating the expected gain and comparing it with the measured (found from the ratio of resistance) we found that the moderate gain was on par with the expected value, however, when comparing our high gain voltages we found a huge difference in the expected and measured. there was almost a 10x difference which is most likely due to poor reading of the o-scope on our part. however, we still had a significant gain which is true for a high gain op amp
 
-The results obtained for the capacitance of the four resistors (results from steps 3 and 4) are in the table below: 
-
-![image](https://github.com/user-attachments/assets/f5629a8c-9629-4b9c-9c50-5690c72611a6)
-Caption: Table that includes the capacitor number, capacitor expected value, range of capacitance, and the measured value of the capacitor.
- 
-The results for the fifth step of the procedure that involved using the D.C. Power Supply are listed below in a table format: 
-
-![image](https://github.com/user-attachments/assets/d0c8f92a-a644-46b0-a517-d197756cd028)
-Caption: Table 3 includes the current, voltage on the power supply, and the voltage read by the DMM. 
-
-The results for the sixth step of the procedure that involved the oscilloscope and function generator are listed below in the table:
- 
-![image](https://github.com/user-attachments/assets/079b0fbd-25cf-4a46-bd19-c2499865e8c1)
-Caption: Table four shows the four different ways to find the amplitude and frequency of the function generator output, using multiple methods. The DMM reads the output voltage in RMS. The formula for RMS voltage is RMS = Vpeak/sqrt(2). 
-
+![IMG_1089](https://github.com/user-attachments/assets/cf25f99a-3485-40e5-b95c-27c005496b93)
+Figure 3: Expected gain vs Actual between the moderate and high gain op amps.
 
 
 # Discussion
