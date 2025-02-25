@@ -58,6 +58,10 @@ Figure 3: Expected gain vs Actual between the moderate and high gain op amps.
 ![IMG_1091](https://github.com/user-attachments/assets/86b71ca6-af1e-454e-89bb-801f02cdcda6)
 Figure 4: Voltage in and out readings and the gain of the voltage follower circuit
 
+5. The next circuit was the integrating op-amp, designed to compute the integral of the input signal. We successfully demonstrated this, as the waveform observed matched the expected integral of the input signal
+
+6. Finally, the differentiating op-amp functions similarly to the integrating op-amp, but instead of computing the integral, it calculates the derivative of the input signal. We successfully observed this behavior on the O-scope.
+
 
 # Discussion
 **Q1:** During our attempt at measuring the voltage via the D.C power supply and using the DMM, our readings were almost exactly if not within ±0.1 of one another. These two instruments agree because the D.C power supply outputs constant voltage and the DMM reads the direct voltage difference. The difference between the two could be due to the cables from the DMM or the DMM reader. Since the values were very close, it is likely due to the small voltage drop that occurs in the cables, which leads to a small difference between the D.C. Power Supply and the reading on the DMM. 
